@@ -220,3 +220,15 @@ main img{
     transform: translateY(-2px);
   }
 }
+
+@media (max-width: 768px) {
+  /* Example: stack side-by-side containers vertically */
+  .container {
+    flex-direction: column;
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+}
